@@ -441,10 +441,25 @@
 //	return 0;
 //}
 
-#include<stdio.h>
-int main(){
-	printf("  *  \n");
-	printf(" * * \n");
-	printf("* * *");
-}
-
+//#include<stdio.h>
+//int main(){
+//	printf("  *  \n");
+//	printf(" * * \n");
+//	printf("* * *");
+//}
+ //write a c program to take a input as an array an display into the screen
+ 
+ #include <stdio.h>
+ int main(){
+ 	int ar[100],a,i;
+ 	printf("Enter the range: ");
+ 	scanf("%d",&a);
+ 	printf("Enter the values: ");
+ 	for(i=0;i<a;i++){
+ 		scanf("%d",&ar[i]);
+	 }
+	 printf("The array numbers is:-\n");
+	 for(i=0;i<a;i++){
+	 	printf("%d\t",ar[i]);
+	 }
+ }
