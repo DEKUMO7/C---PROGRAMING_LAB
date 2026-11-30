@@ -449,17 +449,73 @@
 //}
  //write a c program to take a input as an array an display into the screen
  
- #include <stdio.h>
- int main(){
- 	int ar[100],a,i;
- 	printf("Enter the range: ");
- 	scanf("%d",&a);
- 	printf("Enter the values: ");
- 	for(i=0;i<a;i++){
- 		scanf("%d",&ar[i]);
+// #include <stdio.h>
+// int main(){
+// 	int ar[100],a,i;
+// 	printf("Enter the range: ");
+// 	scanf("%d",&a);
+// 	printf("Enter the values: ");
+// 	for(i=0;i<a;i++){
+// 		scanf("%d",&ar[i]);
+//	 }
+//	 printf("The array numbers is:-\n");
+//	 for(i=0;i<a;i++){
+//	 	printf("%d\t",ar[i]);
+//	 }
+// }
+
+/*w.c.p to read multiple positive and negative elements into an array and separate 
+the positive and negative elements.
+display the positive elements first followed by all negative elements without
+using any sorting method*/
+//#include<stdio.h>
+//int main(){
+//	int n,i;
+//	 printf("Enter the size of the array: ");
+//	 scanf("%d",&n);
+//     int a[n];
+//	 printf("Enter the array elements one by one: ");
+//	 for(i=0;i<n;i++){
+//	 	scanf("%d",&a[i]);
+//	 }
+//	 printf("The positive elements are: ");
+//	 for(i=0;i<n;i++){
+//	 	if(a[i]>=0){
+//	 		printf("%d\t",a[i]);
+//		 }
+//	 }
+//	 printf("\nThe negative elements are: ");
+//	 for(i=0;i<n;i++){
+//	 	if(a[i]<0){
+//	 		printf("%d\t",a[i]);
+//		 }
+//	 }
+//}
+
+//w.c.p to sum of even indext an odd indext elements
+//separetly in an array
+#include<stdio.h>
+int main(){
+	int n,i;
+	 printf("Enter the size of the array: ");
+	 scanf("%d",&n);
+     int a[n],s,b;
+	 printf("Enter the array elements one by one: ");
+	 for(i=0;i<n;i++){
+	 	scanf("%d",&a[i]);
 	 }
-	 printf("The array numbers is:-\n");
-	 for(i=0;i<a;i++){
-	 	printf("%d\t",ar[i]);
+	 printf("The sum of odd elements are: ");
+	 for(i=0;i<n;i++){
+	 	if(i%2!=0){
+	 		s= s + a[i];
+		 }
 	 }
- }
+	 printf("%d",s);
+	 printf("\nThe sum of even elements are: ");
+	 for(i=0;i<n;i++){
+	 	if(i%2==0){
+	 		b= b + a[i];
+		 }
+	 }
+	 printf("%d",b);
+}
