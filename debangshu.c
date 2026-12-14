@@ -464,58 +464,58 @@
 //	 }
 // }
 
-/*w.c.p to read multiple positive and negative elements into an array and separate 
-the positive and negative elements.
-display the positive elements first followed by all negative elements without
-using any sorting method*/
+//write a c program to perform selection sort:
+
 //#include<stdio.h>
 //int main(){
-//	int n,i;
-//	 printf("Enter the size of the array: ");
-//	 scanf("%d",&n);
-//     int a[n];
-//	 printf("Enter the array elements one by one: ");
-//	 for(i=0;i<n;i++){
-//	 	scanf("%d",&a[i]);
-//	 }
-//	 printf("The positive elements are: ");
-//	 for(i=0;i<n;i++){
-//	 	if(a[i]>=0){
-//	 		printf("%d\t",a[i]);
-//		 }
-//	 }
-//	 printf("\nThe negative elements are: ");
-//	 for(i=0;i<n;i++){
-//	 	if(a[i]<0){
-//	 		printf("%d\t",a[i]);
-//		 }
-//	 }
+//	int i,j,n;
+//	printf("Enter the array range: ");
+//	scanf("%d",&n);
+//	int ar[n];
+//	printf("Enter array elements one by one:\n ");
+//	for(i=0;i<n;i++){
+//		scanf("%d",&ar[i]);
+//	}
+//	printf("The array elements are:\n");
+//	for(j=0;j<n;j++){
+//		printf("%d\t",ar[j]);
+//	}
+//	return 0;    
+//	
 //}
 
-//w.c.p to sum of even indext an odd indext elements
-//separetly in an array
+// W.C.P To Perform Selectoin Sort:
 #include<stdio.h>
-int main(){
-	int n,i;
-	 printf("Enter the size of the array: ");
-	 scanf("%d",&n);
-     int a[n],s,b;
-	 printf("Enter the array elements one by one: ");
-	 for(i=0;i<n;i++){
-	 	scanf("%d",&a[i]);
-	 }
-	 printf("The sum of odd elements are: ");
-	 for(i=0;i<n;i++){
-	 	if(i%2!=0){
-	 		s= s + a[i];
-		 }
-	 }
-	 printf("%d",s);
-	 printf("\nThe sum of even elements are: ");
-	 for(i=0;i<n;i++){
-	 	if(i%2==0){
-	 		b= b + a[i];
-		 }
-	 }
-	 printf("%d",b);
+int main()
+{
+	int i,j,n,min,temp;
+	printf("Enter The Array Range:\n");
+	scanf("%d",&n);
+	int ar[n];
+	printf("Enter Array Elements One By One:\n");
+	for(i=0;i<n;i++)
+	{
+		scanf("%d",&ar[i]);
+	}
+	for(i=0;i<n-1;i++)
+	{
+		min=i;
+		for(j=i+1;j<n;j++)
+		{
+			if(ar[j]<ar[min])
+			{
+				min=j;
+			}
+		}
+		temp=ar[i];
+		ar[i]=ar[min];
+		ar[min]=temp;
+	}
+	printf("Array After Pertorming Sorting:\n");
+	for(i=0;i<n;i++)
+	{
+		printf("%d\t",ar[i]);
+	}
+	return 0;
 }
+
